@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propriedade Display #01</title>
+    <style>
+        body {
+            color: white;
+            text-transform: uppercase;
+        }
+
+        .div {
+            display: block;
+            background: crimson;
+        }
+        
+        .spans {
+            font-size: 0;
+        }
+
+        span {
+            font-size: 1rem;
+            margin: 0 5px;  
+            display: inline-block;
+            background: dodgerblue;
+            padding: 5px;
+            border: 5px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="div">div #02</div>
+    <div class="div">div #01</div>
+
+    <div class="spans">
+        <span>span #01</span>
+        <span>span #02</span>
+    </div>
+</body>
+</html>
